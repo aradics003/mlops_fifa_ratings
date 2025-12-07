@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/0c814a6761a44e07b909003d709d2958/artifacts
+end_time: 1763149133585
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0c814a6761a44e07b909003d709d2958
+run_name: indecisive-newt-486
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763149132749
+status: 3
+tags: []
+user_id: akos_main

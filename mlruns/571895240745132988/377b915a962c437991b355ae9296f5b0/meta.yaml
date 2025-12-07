@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/571895240745132988/377b915a962c437991b355ae9296f5b0/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '571895240745132988'
+lifecycle_stage: active
+run_id: 377b915a962c437991b355ae9296f5b0
+run_name: train_20251020_213702
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760989022741
+status: 1
+tags: []
+user_id: akos_main

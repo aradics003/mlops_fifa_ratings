@@ -1,0 +1,35 @@
+{
+  "inference_row": [
+    {
+        "ID": 209658,
+        "Name": "L. Goretzka",
+        "Age": 27,
+        "Photo": "https://cdn.sofifa.net/players/209/658/23_60.png",
+        "Nationality": "Germany",
+        "Flag": "https://cdn.sofifa.net/flags/de.png",
+        "Overall": 87,
+        "Potential": 88,
+        "Club": "FC Bayern München",
+        "Club Logo": "https://cdn.sofifa.net/teams/21/30.png",
+        "Value": "€91M",
+        "Wage": "€115K",
+        "Special": 2312,
+        "Preferred Foot": "Right",
+        "International Reputation": 4.0,
+        "Weak Foot": 4.0,
+        "Skill Moves": 3.0,
+        "Work Rate": "High/ Medium",
+        "Body Type": "Unique",
+        "Real Face": "Yes",
+        "Position": "<span class=\"pos pos28\">SUB",
+        "Joined": "Jul 1, 2018",
+        "Loaned From": null,
+        "Contract Valid Until": 2026,
+        "Height": "189cm",
+        "Weight": "82kg",
+        "Release Clause": "€157M",
+        "Kit Number": 8.0,
+        "Best Overall Rating": null
+    }
+  ]
+}

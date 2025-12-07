@@ -1,0 +1,18 @@
+aliases: []
+creation_timestamp: 1760989030047
+current_stage: None
+deployment_job_state: null
+description: ''
+last_updated_timestamp: 1760989030047
+metrics: null
+model_id: m-11d9da71e0b949d68dff54638060cdd4
+name: FIFA Rating model
+params: null
+run_id: 377b915a962c437991b355ae9296f5b0
+run_link: ''
+source: models:/m-11d9da71e0b949d68dff54638060cdd4
+status: READY
+status_message: null
+storage_location: mlflow-artifacts:/571895240745132988/models/m-11d9da71e0b949d68dff54638060cdd4/artifacts
+user_id: null
+version: 3

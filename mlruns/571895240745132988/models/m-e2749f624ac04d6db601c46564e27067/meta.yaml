@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/571895240745132988/models/m-e2749f624ac04d6db601c46564e27067/artifacts
+creation_timestamp: 1760989735995
+experiment_id: '571895240745132988'
+last_updated_timestamp: 1760989740995
+model_id: m-e2749f624ac04d6db601c46564e27067
+model_type: ''
+name: model
+source_run_id: 8b90e326a9e341c694e01ac677c7f525
+status: 2
+status_message: null

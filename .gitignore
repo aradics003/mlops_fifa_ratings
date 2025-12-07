@@ -1,0 +1,13 @@
+cspell.json
+.venv
+__pycache__
+.pytest_cache
+mlartifacts/
+artifacts/
+min_max_scaler_dict.pkl
+onehot_encoders.pkl
+testing.py
+split_train_test_airflow.py
+train_pipeline.ipynb
+*ipynb_checkpoints
+Monitoring_docker/Monitoring.ipynb

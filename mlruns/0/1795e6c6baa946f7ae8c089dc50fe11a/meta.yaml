@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/1795e6c6baa946f7ae8c089dc50fe11a/artifacts
+end_time: 1763148878590
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 1795e6c6baa946f7ae8c089dc50fe11a
+run_name: luminous-snipe-875
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763148878525
+status: 3
+tags: []
+user_id: akos_main

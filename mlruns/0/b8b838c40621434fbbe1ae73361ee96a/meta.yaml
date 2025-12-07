@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/b8b838c40621434fbbe1ae73361ee96a/artifacts
+end_time: 1763148798076
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: b8b838c40621434fbbe1ae73361ee96a
+run_name: smiling-hawk-912
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763148797976
+status: 3
+tags: []
+user_id: akos_main
