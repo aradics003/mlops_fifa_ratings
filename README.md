@@ -4,7 +4,6 @@
   - **ML service**: a Docker image that runs an MLflow tracking server and a Flask API app (training + inference) together.
   - **Airflow orchestration**: a separate Docker image (`Airflow_docker`) that runs DAGs to schedule model training in MLflow.
   - **Monitoring**: a Streamlit + Evidently app container (`Monitoring_docker`) that provides basic dataset inspection and upload-driven monitoring reports.
-- **What to ignore**: `artifacts/`, `mlartifacts/`, `mlruns/`, `testing.py`, and `train_pipeline.ipynb` — they are not required to run the system or the DAGs.
 
 **Architecture**
 - **ML container (single image)**: built from `Dockerfile` at the project root. It starts an MLflow server on port `5102` and the Flask app on port `8080` inside the container. The Flask app (`app.py`) uses MLflow to log runs and to register model versions under the model name `FIFA Rating model`.
